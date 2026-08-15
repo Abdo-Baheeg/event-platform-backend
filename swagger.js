@@ -1,7 +1,3 @@
-/**
- * OpenAPI 3.0 specification for the Event Platform API.
- */
-
 const swaggerSpec = {
   openapi: '3.0.3',
   info: {
@@ -23,7 +19,6 @@ const swaggerSpec = {
     },
   ],
 
-  // ── Tags ─────────────────────────────────────────────────────────────
   tags: [
     { name: 'Events', description: 'CRUD operations for events' },
     { name: 'Registrations', description: 'Attendee registration management' },
@@ -31,9 +26,7 @@ const swaggerSpec = {
     { name: 'Health', description: 'Server health check' },
   ],
 
-  // ── Paths ────────────────────────────────────────────────────────────
   paths: {
-    // ── Events ───────────────────────────────────────────────────────
     '/api/events': {
       get: {
         tags: ['Events'],
@@ -222,7 +215,6 @@ const swaggerSpec = {
       },
     },
 
-    // ── Registrations ────────────────────────────────────────────────
     '/api/events/{id}/register': {
       post: {
         tags: ['Registrations'],
@@ -341,7 +333,6 @@ const swaggerSpec = {
       },
     },
 
-    // ── Dashboard ────────────────────────────────────────────────────
     '/api/dashboard': {
       get: {
         tags: ['Dashboard'],
@@ -368,7 +359,6 @@ const swaggerSpec = {
       },
     },
 
-    // ── Health ────────────────────────────────────────────────────────
     '/api/health': {
       get: {
         tags: ['Health'],
@@ -393,10 +383,8 @@ const swaggerSpec = {
     },
   },
 
-  // ── Components ───────────────────────────────────────────────────────
   components: {
     schemas: {
-      // ── Event ──────────────────────────────────────────────────────
       Event: {
         type: 'object',
         properties: {
@@ -453,7 +441,6 @@ const swaggerSpec = {
         },
       },
 
-      // ── Registration ───────────────────────────────────────────────
       Registration: {
         type: 'object',
         properties: {
@@ -486,7 +473,6 @@ const swaggerSpec = {
         },
       },
 
-      // ── Dashboard ──────────────────────────────────────────────────
       DashboardStats: {
         type: 'object',
         properties: {
@@ -508,7 +494,6 @@ const swaggerSpec = {
         },
       },
 
-      // ── Error ──────────────────────────────────────────────────────
       ErrorResponse: {
         type: 'object',
         properties: {
